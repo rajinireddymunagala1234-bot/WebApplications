@@ -1,0 +1,42 @@
+{
+  "request_type": "JSON",
+  "command": "generateQuickInvoice",
+  "merchant_id": "YOUR_MERCHANT_ID", 
+  "currency": "INR",
+  "customer_name": "Jayaprakash S",
+  "customer_email_id": "jayaprakash@rbsgo.com",
+  "customer_mobile_no": "9047121150",
+  "customer_email_subject": "Invoice Order",
+  "bill_delivery_type": "SMS",
+  "invoice_description": "Test Invoice",
+  "merchant_reference_no": "1001",
+  "merchant_reference_no1": "2001",
+  "merchant_reference_no2": "3001",
+  "merchant_reference_no3": "4001",
+  "merchant_reference_no4": "5001",
+  "valid_for": "3",
+  "valid_type": "days",
+  "amount": "2200.00",
+  "terms_and_conditions": "Payment within 3 days.",
+  "sms_content": "Pls pay your LegalEntity_Name bill # Invoice_ID for Invoice_Currency Invoice_Amount online at Pay_Link.",
+  "order_list": [
+    {
+      "order_id": "ORD-20251027-001",
+      "amount": "1500.00",
+      "currency": "INR",
+      "customer_name": "Jayaprakash S",
+      "customer_email_id": "jayaprakash@rbsgo.com",
+      "customer_mobile_no": "9999999999",
+      "invoice_description": "Hotel stay"
+    },
+    {
+      "order_id": "ORD-20251027-002",
+      "amount": "700.00",
+      "currency": "INR",
+      "customer_name": "Jayaprakash S",
+      "customer_email_id": "jayaprakash@rbsgo.com",
+      "customer_mobile_no": "9999999999",
+      "invoice_description": "Dinner charges"
+    }
+  ]
+}
